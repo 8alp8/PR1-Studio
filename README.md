@@ -6,7 +6,7 @@ Learn object-oriented programming fundamentals and prepare for exams with 100 or
 
 No installation required. You can try it directly in your browser:
 
-👉 [![Launch App](https://shields.io▶_CLICK_HERE_TO_TRY-2ea44f?style=for-the-badge)](https://8alp8.github.io/PR1-Studio/)
+👉 ## [Click Here to Try](https://8alp8.github.io/PR1-Studio/)
 
 ![PR1 Studio workspace showing a C++ editor and a Markdown exercise](docs/preview.png)
 
