@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d13">
+  <title>PR1 Markdown Studio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6M9 12h12"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-loader" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-file-pdf" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 15h2a1.5 1.5 0 0 0 0-3H8v6M14 18v-6h1.2a2.2 2.2 0 0 1 0 4.4H14M19 12h-2v6m0-3h1.5"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z M17 21v-8H7v8M7 3v5h8"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16ZM5 2l.7 2.3L8 5l-2.3.7L5 8l-.7-2.3L2 5l2.3-.7L5 2Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3.1 1.3v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3.1-1.3l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-1.3-3.1h-.2a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 1.3-3.1l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3.1-1.3v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3.1 1.3l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 1.3 3.1h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-1.3 3.1Z"/></symbol>
+    <symbol id="i-panel-left" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3l-9 9"/><path d="M18 13v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 7 5 5-5 5M12 17h8"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22zM4 5.5v14A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
+  </svg>
+
+  <div id="app">
+    <section id="home-screen" class="screen home-screen">
+      <main class="home-left">
+        <header class="brand-row">
+          <div class="brand-mark"><svg><use href="#i-code"/></svg></div>
+          <div class="brand-name"><h1>PR1 <span>Studio</span></h1></div>
+        </header>
+
+        <section class="home-intro">
+          <h2>Think clearly.<br><em>Code it yourself.</em></h2>
+          <p>Choose a task, build the classes, and test your exam skills.</p>
+        </section>
+
+        <aside class="home-quote" aria-label="Quote of the day">
+          <div class="quote-orbits" aria-hidden="true">
+            <div class="orbit orbit-a"><i></i></div>
+            <div class="orbit orbit-b"><i></i></div>
+            <div class="orbit orbit-c"><i></i></div>
+          </div>
+          <div class="quote-content">
+            <div class="quote-mark">“</div>
+            <blockquote id="quote-text">The purpose of computing is insight, not numbers.</blockquote>
+            <div class="quote-divider"></div>
+            <div id="quote-author" class="quote-author">RICHARD HAMMING</div>
+            <div id="quote-source" class="quote-source">The Art of Doing Science and Engineering</div>
+          </div>
+        </aside>
+      </main>
+
+      <aside class="home-right">
+        <div class="ambient-glow glow-a"></div><div class="ambient-glow glow-b"></div>
+        <section class="task-picker-panel">
+          <div class="task-list-heading">
+            <div><span class="section-title">TASKS</span><span id="task-count" class="count-chip">14</span></div>
+            <button id="add-task-btn" class="new-task-button" type="button"><svg><use href="#i-plus"/></svg> New task</button>
+          </div>
+          <div class="task-search-wrap">
+            <svg><use href="#i-search"/></svg>
+            <input id="task-search" type="search" placeholder="Search tasks…" autocomplete="off">
+          </div>
+          <div id="home-task-list" class="home-task-list"><div class="loading-state">Loading tasks…</div></div>
+        </section>
+      </aside>
+    </section>
+
+    <section id="work-screen" class="screen work-screen hidden">
+      <header class="work-topbar">
+        <div class="topbar-left">
+          <button id="back-home-btn" class="icon-button" type="button" title="Tasks"><svg><use href="#i-arrow-left"/></svg></button>
+          <div class="task-menu-wrap">
+            <button id="task-menu-btn" class="task-menu-button" type="button" aria-expanded="false">
+              <span class="task-menu-index" id="active-task-index">01</span>
+              <strong id="active-task-title">Cloud Garden</strong>
+              <svg><use href="#i-chevron-down"/></svg>
+            </button>
+            <div id="task-menu" class="task-menu hidden"></div>
+          </div>
+          <div class="topbar-divider"></div>
+          <div class="top-tabs">          <div class="file-tabs" role="tablist" aria-label="Workspace files">
+            <button class="file-tab active" data-file="solution.h" type="button"><span class="file-badge header-file">H</span> solution.h</button>
+            <button class="file-tab" data-file="solution.cpp" type="button"><span class="file-badge cpp-file">C</span> solution.cpp</button>
+            <button class="file-tab" data-file="main.cpp" type="button"><span class="file-badge main-file">M</span> main.cpp <span class="test-tag">TEST</span></button>
+          </div>          <div id="resource-tabs" class="resource-tabs">
+            <button class="resource-tab active" data-resource="pdf" type="button"><svg><use href="#i-file-pdf"/></svg> SPEC</button>
+            <button class="resource-tab" data-resource="cppref" type="button">R · C++ reference</button>
+            <button class="resource-tab" data-resource="lecture" type="button">P · PR1 slides</button>
+            <button class="resource-tab" data-resource="text" type="button"><svg><use href="#i-book"/></svg> Task notes</button>
+          </div></div>
+
+        </div>
+        <div class="topbar-right"><span id="save-state" class="save-state"><span></span> Saved</span>
+<button id="run-btn" class="run-button" type="button"><svg><use href="#i-play"/></svg> Compile </button>
+<button id="reset-task-btn" class="toolbar-button" type="button">Reset</button>
+<button id="hand-in-btn" class="toolbar-button" type="button">Hand in</button>
+<button id="save-btn" class="toolbar-button" type="button" title="Save (Ctrl+S)"><svg><use href="#i-save"/></svg><span>Save</span></button>
+<button id="settings-btn" class="icon-button settings-button" type="button" title="Settings" aria-label="Settings"><svg><use href="#i-settings"/></svg></button>
+        </div>
+      </header>
+
+      <main class="work-area" id="work-area">
+        <section class="editor-pane">
+          <div class="editor-heading-row">
+            <div class="editor-title"><span class="editor-title-icon"><svg><use href="#i-code"/></svg></span><div><strong>Workspace files</strong></div></div>
+          </div>
+
+          <div class="editor-wrap" id="editor-wrap">
+            <textarea id="code-editor" spellcheck="false" aria-label="C++ code editor"></textarea>
+            <div id="embedded-view" class="embedded-view hidden">
+              <div class="embedded-view-bar">
+                <span id="embedded-view-title">C++ reference</span>
+                <a id="embedded-view-open" href="https://en.cppreference.com/" target="_blank" rel="noopener">Open in new tab ↗</a>
+              </div>
+              <iframe id="embedded-frame" title="C++ reference" loading="lazy" referrerpolicy="no-referrer"></iframe>
+            </div>
+            <div id="editor-fallback-note" class="fallback-note hidden">Plain text editor available.</div>
+          </div>
+          <div class="editor-bottom">
+
+            <div id="compiler-resize" class="compiler-resize" role="separator" aria-label="Resize compiler panel"></div>
+            <section class="output-panel">
+              <span id="output-status" class="terminal-status hidden">Ready</span>
+              <div id="grade-summary" class="grade-summary hidden"></div>
+              <pre tabindex="0" id="output-content" class="output-content">Program output will appear here.</pre>
+            </section>
+          </div>
+        </section>
+
+        <div id="resize-handle" class="resize-handle" title="Resize resource panel"><span></span></div>
+
+        <aside id="resource-pane" class="resource-pane">
+          <header class="resource-header">
+            <div class="resource-heading"><div class="resource-icon"><svg><use href="#i-book"/></svg></div><div><strong id="resource-title">Task description</strong><span id="resource-subtitle">Markdown task description</span></div></div>
+            <div class="resource-actions">
+              <button id="edit-prompt-btn" class="resource-icon-button" type="button" title="Edit task description"><svg><use href="#i-file-text"/></svg></button>
+              <button id="open-pdf-btn" class="resource-icon-button" type="button" title="Open PDF in a new tab"><svg><use href="#i-external"/></svg></button>
+              <button id="collapse-resource-btn" class="resource-icon-button" type="button" title="Hide resource panel"><svg><use href="#i-panel-left"/></svg></button>
+            </div>
+          </header>
+
+          <div class="resource-body">
+            <div id="pdf-view" class="pdf-view">
+              <div class="pdf-placeholder"><div class="placeholder-icon"><svg><use href="#i-file-pdf"/></svg></div><strong>Task document</strong><span>Loading task description…</span></div>
+            </div>
+            <iframe id="resource-reference" class="resource-reference hidden" title="Resource"></iframe>
+            <a id="resource-external" class="resource-external hidden" target="_blank" rel="noopener">Open resource in a new tab ↗</a>
+            <div id="prompt-preview" class="prompt-preview hidden"></div>
+            <div id="prompt-editor" class="prompt-editor hidden">
+              <div class="prompt-editor-top"><span>MARKDOWN</span><span>Rendered after saving</span></div>
+              <textarea id="prompt-input" spellcheck="false" placeholder="Write a task description in Markdown…"></textarea>
+              <div class="prompt-editor-actions"><button id="cancel-prompt-btn" class="subtle-button" type="button">Cancel</button><button id="save-prompt-btn" class="primary-button" type="button">Save and view</button></div>
+            </div>
+          </div>
+        </aside>
+      </main>
+      <button id="expand-resource-btn" class="expand-resource-button hidden" type="button" title="Show resource panel"><svg><use href="#i-book"/></svg></button>
+    </section>
+  </div>
+
+  <div id="new-task-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="new-task-heading">
+    <div class="modal-card new-task-card">
+      <div class="modal-heading"><div><span class="eyebrow">NEW TASK</span><h2 id="new-task-heading">Create task</h2></div><button class="modal-close" data-close-modal type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+      <label class="field-label" for="new-task-title">Task name</label>
+      <input id="new-task-title" class="modal-input" type="text" maxlength="90" placeholder="e.g. Library Desk" autocomplete="off">
+      <label class="field-label" for="new-task-prompt">Task description <span>Markdown supported</span></label>
+      <textarea id="new-task-prompt" class="modal-textarea" placeholder="Paste a task description here…&#10;&#10;## Basic functionality&#10;...&#10;&#10;$$ f(x) = x^2 $$"></textarea>
+      <div class="modal-footer"><span>You can edit the text later.</span><button id="create-task-btn" class="primary-button" type="button">Create and open <svg><use href="#i-chevron-right"/></svg></button></div>
+    </div>
+  </div>
+
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-heading">
+    <div class="modal-card settings-card">
+      <div class="modal-heading"><div><span class="eyebrow">PROJECT</span><h2 id="settings-heading">Settings</h2></div><button class="modal-close" data-close-modal type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+      <p class="settings-help" id="compiler-info">C++20 compiler status</p>
+      <div class="modal-footer"><span>Compilation runs in your browser.</span><button id="save-settings-btn" class="primary-button" type="button">Close</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  
+  
+  <script src="./markdown.js"></script>
+  <script src="./catalog-data.js"></script>
+  <script src="./static.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
