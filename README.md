@@ -17,15 +17,6 @@ No installation required. You can try it directly in your browser:
 - 30-point basic functionality and 10- and 15-point bonuses
 - Local autosave, reset, and submission
 
-## Publish with GitHub Pages
-
-1. Push the contents of this folder to the root of a GitHub repository. Keep `index.html`, `.nojekyll`, `docs/`, and `vendor/` in place.
-2. Open **Settings → Pages → Build and deployment**.
-3. Choose **Deploy from a branch**, then select `main` and `/(root)`.
-4. Save and share the URL displayed on the Pages screen after deployment.
-
-The compiler files are large. Use Git or GitHub Desktop to push them.
-
 ## Usage
 
 No local installation is required for learners. The first compilation downloads approximately 115 MB of compiler resources. Use a current browser with WebAssembly exception handling support.
