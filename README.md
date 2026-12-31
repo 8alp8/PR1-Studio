@@ -2,6 +2,13 @@
 
 Learn object-oriented programming fundamentals and prepare for exams with 100 original, exam-style C++ exercises. Write, compile, test, and score your solutions directly in the browser.
 
+## 🚀 Live Demo
+
+No installation required. You can try it directly in your browser:
+
+👉 **https://8alp8.github.io/PR1-Studio/**
+
+
 ![PR1 Studio workspace showing a C++ editor and a Markdown exercise](docs/preview.png)
 
 ## Features
